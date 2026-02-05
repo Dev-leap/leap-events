@@ -1,0 +1,11 @@
+terraform {
+  required_version = ">= 1.0"
+}
+
+output "name" {
+  value = "Dev Challa"
+}
+
+output "position_title" {
+  value = "Senior DevOps Engineer"
+}
